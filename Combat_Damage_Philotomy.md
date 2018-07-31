@@ -1,6 +1,6 @@
 # Damage and Hit Points
 
-Adapted from [Philotomy's Musings](<http://save.vs.totalpartykill.ca/grab-bag/philotomy/]).
+Adapted from [Philotomy's Musings](http://save.vs.totalpartykill.ca/grab-bag/philotomy/).
 
 # Hit Points
 
