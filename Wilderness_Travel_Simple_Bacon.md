@@ -40,13 +40,13 @@ Hours to cross or explore 6 miles (a standard hex.) (You may need to make adjust
 | Jungle      | 6                                             | 4-6                        |
 | Swamp       | 6                                             | 4-6                        |
 
-| **Terrain** | **Miles per day without FATIGUE** | **Hexes per day without FATIGUE** |
-| ----------- | --------------------------------- | --------------------------------- |
-| Road        | 72                                | 12                                |
-| Plain       | 24                                | 4                                 |
-| Mountain    | 6                                 | 1                                 |
-| Hill        | 18                                | 3                                 |
-| Forest      | 12                                | 2                                 |
-| Desert      | 12                                | 2                                 |
-| Jungle      | 12                                | 2                                 |
-| Swamp       | 12                                | 2                                 |
+| **Terrain** | **Miles per day without FATIGUE** | **6-mile hexes per day without FATIGUE** |
+| ----------- | --------------------------------- | ---------------------------------------- |
+| Road        | 72                                | 12                                       |
+| Plain       | 24                                | 4                                        |
+| Mountain    | 6                                 | 1                                        |
+| Hill        | 18                                | 3                                        |
+| Forest      | 12                                | 2                                        |
+| Desert      | 12                                | 2                                        |
+| Jungle      | 12                                | 2                                        |
+| Swamp       | 12                                | 2                                        |
