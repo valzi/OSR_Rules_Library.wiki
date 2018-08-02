@@ -1,26 +1,25 @@
 # Overland Travel
 
-## Navigation (and Getting Lost)
+## Navigation
 
-To navigate accurately (without getting lost,) roll 1d6.
-Keeping a large landmark in sight can improve or ensure the chances of accurate navigation.
+To navigate accurately (without getting lost,) roll 1d6. A player character with relevant local knowledge may improve the roll by 1.
+
+Keeping a large landmark in sight ensures the chances of accurate navigation.
+
+| **Terrain**            | **Chance of Getting Lost** |
+| ---------------------- | -------------------------- |
+| Road                   | Never                      |
+| Plain                  | 1 in 6                     |
+| Mountain, Hill, Forest | 2 in 6                     |
+| Desert, Jungle, Swamp  | 3 in 6                     |
+
+### Getting Lost
 
 When lost, the party randomly moves to a different hex adjacent to the one intended. Roll 1d6 to choose which one. 
-1 = NW
-2
-3
-4
-5
-6
 
-### Staying On-Track
-
-Roll 1d6. A player with relevant knowledge may improve the roll by one. **To stay on-track**, the result must be:
-
-Road: anything
-Plain: 1-5
-Mountain, Hill, Forest: 1-2
-Desert, Jungle, Swamp: 1-3
+| 1-2  | The party wanders left  |
+| ---- | ----------------------- |
+| 3-4  | The party wanders right |
 
 ## Overland Travel Chart
 
