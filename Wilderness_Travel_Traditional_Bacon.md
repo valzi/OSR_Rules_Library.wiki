@@ -5,20 +5,20 @@
 
 Hours to cross or explore 6 miles (a standard hex) by MOVE score.
 
-| **MOVE** | **15** | **12** | **9** | **6** | **3** | **Navigation [Check] or d6 result** |
-| -------- | ------ | ------ | ----- | ----- | ----- | ----------------------------------- |
-| Road     | 1      | 1      | 2     | 3     | 4     | Never                               |
-| Plain    | 2      | 3      | 4     | 5     | 6     | [MOVE+WIS+7] or 6                   |
-| Mountain | 6      | 7      | 8     | 9     | 10    | [MOVE+WIS-5] or 5-6                 |
-| Hill     | 3      | 4      | 5     | 6     | 7     | [MOVE+WIS-5] or 5-6                 |
-| Forest   | 4      | 5      | 6     | 7     | 8     | [MOVE+WIS-5] or 5-6                 |
-| Desert   | 4      | 5      | 6     | 7     | 8     | [MOVE+WIS-2] or 4-6                 |
-| Jungle   | 5      | 6      | 7     | 8     | 9     | [MOVE+WIS-2] or 4-6                 |
-| Swamp    | 5      | 6      | 7     | 8     | 9     | [MOVE+WIS-2] or 4-6                 |
+|          | **15** | **12** | **9** | **6** | **3** | **Get lost** on d6 result? |
+| -------- | ------ | ------ | ----- | ----- | ----- | -------------------------- |
+| Road     | 1      | 1      | 2     | 3     | 4     | Never                      |
+| Plain    | 2      | 3      | 4     | 5     | 6     | 6                          |
+| Mountain | 6      | 7      | 8     | 9     | 10    | 5-6                        |
+| Hill     | 3      | 4      | 5     | 6     | 7     | 5-6                        |
+| Forest   | 4      | 5      | 6     | 7     | 8     | 5-6                        |
+| Desert   | 4      | 5      | 6     | 7     | 8     | 4-6                        |
+| Jungle   | 5      | 6      | 7     | 8     | 9     | 4-6                        |
+| Swamp    | 5      | 6      | 7     | 8     | 9     | 4-6                        |
 
 ### Terrain
 
-> 7-(MOVE÷3) = hours to cross 6 miles of **Plains**.
+> 7-(Movement rate÷3) = hours to cross 6 miles of **Plains**.
 >
 > **Road** = -2 hours (min of 1 hour.)
 >
