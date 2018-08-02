@@ -1,7 +1,5 @@
 # Overland Travel
 
-A party cannot partially enter a hex. They must spend the required time to enter a hex or remain in their current hex.
-
 > For compatibility, note that the following rules work as if assuming that Player Characters have a base movement rate of 120' in B/X, LL, et cetera. In the GLOG, it is as if every player character has a MOVE score of 12.
 >
 > 
@@ -31,9 +29,11 @@ When lost, the party randomly moves to a different hex adjacent to the one inten
 
 ## Travel Time Per Day
 
-A party may travel up to 12 hours.
+A party cannot partially enter a hex. They must spend the required time to enter a hex or remain in their current hex.
 
-A party may push it and travel up to 16 hours. If they do, they may only travel 6 hours the next day.
+They may travel up to 12 hours.
+
+They may push it and travel up to 16 hours. If they do, they may only travel 6 hours the next day.
 
 ## Travel Chart
 
