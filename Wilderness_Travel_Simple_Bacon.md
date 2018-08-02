@@ -10,7 +10,7 @@ When lost, the party randomly moves to a different hex adjacent to the one inten
 
 ### Staying On-Track
 
-Roll 1d6. **To stay on-track**, the result must be:
+Roll 1d6. A player with relevant knowledge may improve the roll by one. **To stay on-track**, the result must be:
 
 Road: anything
 Plain: 1-5
