@@ -3,10 +3,15 @@
 ## Navigation (and Getting Lost)
 
 To navigate accurately (without getting lost,) roll 1d6.
+Keeping a large landmark in sight can improve or ensure the chances of accurate navigation.
 
-Keeping a large landmark in sight can improve or ensure the chances of accurate navigation, according to the referee's decision.
-
-When lost, the party randomly moves to a different hex adjacent to the one intended.
+When lost, the party randomly moves to a different hex adjacent to the one intended. Roll 1d6 to choose which one. 
+1 = NW
+2
+3
+4
+5
+6
 
 ### Staying On-Track
 
