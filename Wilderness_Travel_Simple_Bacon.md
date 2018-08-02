@@ -19,13 +19,13 @@ Desert, Jungle, Swamp: 1-3
 
 ## Overland Travel Chart
 
-A party may travel up to 12 hours without gaining FATIGUE. Traveling more than 12 hours adds 1 fatigue per hour. See *Conditions*.
+A party may travel up to 12 hours. A party may push it and travel up to 16 hours, but they may only travel 6 hours next day.
 
 A party cannot partially enter a hex. 
 
 (For compatibility reasons, note that this means player characters would have a base movement rate of 120' in B/X, LL, et cetera. In the GLOG, every player character has a MOVE score of 12.)
 
-### Traditional Overland Travel Chart
+### Overland Travel Chart
 
 Hours to cross or explore 6 miles (a standard hex.) (You may need to make adjustments to your hexes or to these rules if you're using a different hex size.)
 
