@@ -2,7 +2,7 @@
 
 ## Navigation (and Getting Lost)
 
-To navigate accurately (without getting lost,) check MOVE with the following changes:
+To navigate accurately (without getting lost,) roll 1d6.
 
 Keeping a large landmark in sight can improve or ensure the chances of accurate navigation, according to the referee's decision.
 
@@ -23,7 +23,7 @@ A party may travel up to 12 hours. A party may push it and travel up to 16 hours
 
 A party cannot partially enter a hex. They must spend the required time to enter a hex or remain in their current hex.
 
-(For compatibility reasons, note that this means player characters have a base movement rate of 120' in B/X, LL, et cetera. In the GLOG, every player character has a MOVE score of 12.)
+(For compatibility, note that these rules work as if assuming that Player Characters have a base movement rate of 120' in B/X, LL, et cetera. In the GLOG, it is as if every player character has a MOVE score of 12.)
 
 ### Overland Travel Chart
 
