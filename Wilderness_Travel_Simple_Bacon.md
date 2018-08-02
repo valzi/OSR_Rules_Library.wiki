@@ -21,32 +21,21 @@ Desert, Jungle, Swamp: 1-3
 
 A party may travel up to 12 hours. A party may push it and travel up to 16 hours, but they may only travel 6 hours next day.
 
-A party cannot partially enter a hex. 
+A party cannot partially enter a hex. They must spend the required time to enter a hex or remain in their current hex.
 
-(For compatibility reasons, note that this means player characters would have a base movement rate of 120' in B/X, LL, et cetera. In the GLOG, every player character has a MOVE score of 12.)
+(For compatibility reasons, note that this means player characters have a base movement rate of 120' in B/X, LL, et cetera. In the GLOG, every player character has a MOVE score of 12.)
 
 ### Overland Travel Chart
 
 Hours to cross or explore 6 miles (a standard hex.) (You may need to make adjustments to your hexes or to these rules if you're using a different hex size.)
 
-| **Terrain** | **Hours to Enter or Explore 6 Miles (1 Hex)** | **Get Lost on d6 result?** |
-| ----------- | --------------------------------------------- | -------------------------- |
-| Road        | 1                                             | Never                      |
-| Plain       | 3                                             | 6                          |
-| Mountain    | 7                                             | 5-6                        |
-| Hill        | 4                                             | 5-6                        |
-| Forest      | 5                                             | 5-6                        |
-| Desert      | 5                                             | 4-6                        |
-| Jungle      | 6                                             | 4-6                        |
-| Swamp       | 6                                             | 4-6                        |
-
-| **Terrain** | **Miles per day without FATIGUE** | **6-mile hexes per day without FATIGUE** |
-| ----------- | --------------------------------- | ---------------------------------------- |
-| Road        | 72                                | 12                                       |
-| Plain       | 24                                | 4                                        |
-| Mountain    | 6                                 | 1                                        |
-| Hill        | 18                                | 3                                        |
-| Forest      | 12                                | 2                                        |
-| Desert      | 12                                | 2                                        |
-| Jungle      | 12                                | 2                                        |
-| Swamp       | 12                                | 2                                        |
+| **Terrain**  | **Hours to Enter or Explore 6 Mi.** | **Mi./day** | **6-mi. Hexes/day** | **Chance of Getting Lost** |
+| ------------ | ----------------------------------- | ----------- | ------------------- | -------------------------- |
+| **Road**     | 1                                   | 72          | 12                  | Never                      |
+| **Plain**    | 3                                   | 24          | 4                   | 1 in 6                     |
+| **Hill**     | 4                                   | 18          | 3                   | 2 in 6                     |
+| **Forest**   | 5                                   | 12          | 2                   | 2 in 6                     |
+| **Desert**   | 5                                   | 12          | 2                   | 3 in 6                     |
+| **Jungle**   | 6                                   | 12          | 2                   | 3 in 6                     |
+| **Swamp**    | 6                                   | 12          | 2                   | 3 in 6                     |
+| **Mountain** | 7                                   | 6           | 1                   | 2 in 6                     |
