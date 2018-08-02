@@ -20,9 +20,9 @@ Roll one Hit Die (HD) per level (at character creation and each time a level is 
 
 > In OD&D, a normal man has 1-6 hit points, and all weapons do 1-6 hit points of damage. In other words, the average man can be slain with a single damage roll from any weapon. This makes perfect sense given D&D's abstract system: a dagger thrust can kill you just as readily as a chop from a greataxe.
 
-Weapons may gain advantage (roll 2d20 when attempting to hit an enemy and keep the better result) or bonuses (such as +4) as the referee deems appropriate. They may even grant initiative without an initiative roll in certain situations. 
+Advantageous use of a weapon may result in a to-hit roll gaining advantage (roll 2d20 when attempting to hit an enemy and keep the better result) or a bonus (such as +5) as the referee deems appropriate. The referee may even grant initiative in certain situations.
 
-A bonus damage die of the weapon’s type may be added to the roll if the ideal weapon was used against an enemy type (for example, using a blunt weapon vs. a skeleton.)
+An additional damage die may be added to the roll if the ideal weapon was used against an enemy type (for example, using a blunt weapon vs. a skeleton.)
 
 ## Two-handed weapons
 
