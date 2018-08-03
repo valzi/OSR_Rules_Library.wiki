@@ -3,9 +3,9 @@
 
 ## Check
 
-> **Stat Check**: roll a D20 equal to target value or under target value.
+> **Check**: roll a D20 equal to stat value or under stat value.
 
-Sometimes, the referee might ask a player character to make a check against a stat. For example, MOVE might be checked to attempt to jump over a pit or STR might be checked to attempt to push a heavy or stuck object.
+Sometimes, the referee might ask a player character to make a check against a stat. For example, STR might be checked to attempt to push a heavy or stuck object.
 
 To check a stat, a player rolls 1D20 and, if the result is less than or equal to the stat (this is the "Target Number"), the check succeeds. If the roll is greater than the ability, the check fails.
 
