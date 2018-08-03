@@ -1,6 +1,6 @@
 ### Appropriate Weapon
 
-You may add a bonus damage die (of the weapon’s type) to the roll if you attack an enemy from hiding or use the ideal weapon against an enemy type . Multiple bonuses results in multiple extra damage dice.cked
+Add another damage die (of the weapon’s type) to the roll when attacking from hiding or when using the ideal weapon against an enemy type . Multiple bonuses results in additional damage dice.
 
 ------
 
