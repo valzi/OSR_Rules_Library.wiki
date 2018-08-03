@@ -1,5 +1,3 @@
-# Damage
-
 ## Weapon Damage
 
 Every weapon uses a d6 when determining damage.
