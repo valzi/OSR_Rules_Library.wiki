@@ -1,10 +1,10 @@
 # Experience Points
 
-### Recovered Treasure
+### Sold Treasure Becomes Experience
 
-Coins and any treasure that is converted to coins will produce experience points at a rate of 1 experience point per 1 gold piece, once the treasure is safe. (If a player character sleeps 8 hours or spends the treasure, the treasure is considered "safe.") 
+1 experience point is gained for each gold piece of *treasure* spent. This is the only way to gain XP. 
 
-GP stolen from civilized settlements does not count. Only treasure taken from a dungeon, wilderness hideaway, bandits, or other such "adventure locations" counts for experience.
+Items stolen from civilized settlements does not count. Only treasure taken from a dungeon, wilderness hideaway, bandits, or other such "adventure locations" counts for experience.
 
 ### Division of Experience
 

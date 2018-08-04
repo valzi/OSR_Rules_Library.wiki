@@ -3,9 +3,14 @@
 
 ## Time Definitions
 
-> 1 Haven turn = 4 weeks. 
-> 1 Standard turn = about 10 minutes.
-> 1 Combat Round = about 6 seconds. 
+### Turns/Rounds
+
+1 **Haven Turn** = 4 weeks. 
+1 **Overland Turn** = *varies*.
+1 **Turn** = about 10 minutes.
+1 **Combat Round** = about 6 seconds. 
+
+### Time
 
 6 Seconds = 1 Combat Round
 10 Combat Rounds = 1 Minute
@@ -13,8 +18,13 @@
 6 Local Turns = 1 Hour
 24 Hours = 1 Day
 7 Days = 1 Week
-5 Weeks = 1 Month (35 Days)
-10 Months = 1 Year (350 days) 
+4 Weeks = 1 Month (28 Days)
+12 Months = 1 Year (336 days) 
+
+## Haven Turn
+
+http://www.paperspencils.com/2017/06/11/the-haven-turn/
+1 month **Haven Turns** may be spent on one downtime action per player. May only be taken to celebrate a safe return from an adventure. A lot of things should probably happen in the world during this time.
 
 ## Overland Turn
 
@@ -64,11 +74,6 @@ Exploration turns are used in dungeons, cities, buildings, and so forth.
    4. Snag
    5. Prowess
    6. Poor Health 
-
-## Haven Turn
-
-http://www.paperspencils.com/2017/06/11/the-haven-turn/
-1 month **Haven Turns** may be spent on one downtime action per player. May only be taken to celebrate a safe return from an adventure. A lot of things should probably happen in the world during this time.
 
 ## Encounters
 

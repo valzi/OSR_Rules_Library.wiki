@@ -1,5 +1,3 @@
-
-
 ## Light Sources, Usage Die
 
 A Light Source depletes according to die rolls and illuminates an area.

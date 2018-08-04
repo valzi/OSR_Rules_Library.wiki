@@ -2,14 +2,26 @@
 
 # Overland Encounters, Simple
 
-**Random Travel Encounters (d6)**
+Encounters are checked once when the party is sleeping, once per hex moved through (or once per 6 miles), and whenever the party is loud.
 
-**1. Monster Event** (assign scenarios to monsters for players to discover)
+## Encounter tables
 
-**2. Monster Omen Event** (A sign that a creature is nearby)
+The following tables show *typical* results on a d6. You may wish to use different probabilities for specific locations.
 
-**3. Non-Combat Event (not during night)** (Usually npcs, often with a hook/problem.)
+### Plains, Roads
 
-**4 Mundane Event** (Mostly interpersonal conflict/friendship in party.)
+| 1-3     | 4          | 5            | 6       |
+| ------- | ---------- | ------------ | ------- |
+| Nothing | Non-combat | Monster Omen | Monster |
 
-**5-6 (none)**
+### Desert, Forest, Hills
+
+| 1-2     | 3          | 4            | 5-6     |
+| ------- | ---------- | ------------ | ------- |
+| Nothing | Non-combat | Monster Omen | Monster |
+
+### Jungle, Mountains, Swamp
+
+| 1       | 2          | 3            | 4-6     |
+| ------- | ---------- | ------------ | ------- |
+| Nothing | Non-combat | Monster Omen | Monster |
