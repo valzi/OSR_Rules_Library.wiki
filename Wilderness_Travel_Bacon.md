@@ -1,5 +1,4 @@
-
-# Overland Travel
+# Wilderness Travel
 
 ## Navigation (and Getting Lost)
 
@@ -15,7 +14,7 @@ When lost, the party randomly moves to a different hex adjacent to the one inten
 
 ------
 
-> Alternately, the GM can roll 1d6 and consult the Overland Travel Chart to determine whether the party becomes lost. This allows the referee to avoid telling the players that they went the wrong way allowing nothing more than a description the environment they find themselves moving through.
+> Alternately, the GM can roll 1d6 and consult the Wilderness Travel Chart to determine whether the party becomes lost. This allows the referee to avoid telling the players that they went the wrong way allowing nothing more than a description the environment they find themselves moving through.
 >
 > 
 >
@@ -29,7 +28,7 @@ When lost, the party randomly moves to a different hex adjacent to the one inten
 >
 > Desert, Jungle, Swamp: 1-3
 
-## Overland Travel Chart
+## Wilderness Travel Chart
 
 When traveling across plains a character may travel as many miles as their movement score in a day, rounded down to the nearest multiple of 6, without gaining FATIGUE. (This is because a hex is typically 6 miles wide. A party cannot partially enter a hex.)
 

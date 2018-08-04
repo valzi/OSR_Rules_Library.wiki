@@ -1,7 +1,6 @@
+# Traditional Wilderness Travel
 
-# Traditional Overland Travel
-
-### Traditional Overland Travel Chart
+### Traditional Wilderness Travel Chart
 
 Hours to cross or explore 6 miles (a standard hex) by MOVE score.
 
