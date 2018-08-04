@@ -1,6 +1,6 @@
 ### Reaction Check
 
-When a monster or NPC is encountered, the referee may request that a reaction be rolled by whichever party member is in front.
+When a monster or NPC is encountered, a reaction may be rolled.
 
 ## Reaction Rolls
 
@@ -16,7 +16,7 @@ All reaction rolls are made with two dice - d6s by default. Each side brings one
 
 The game master determines both die sizes, but the PC die should be based on what steps the PCs are or aren’t taking to make a certain sort of impression - acting threatening or friendly? Somewhere they belong or not? Well dressed or filthy? Asking clarifying questions is a good idea here.
 
-Die Steps for Reaction Dice
+### Die Steps for Reaction Dice
 
 For both sides of the reaction roll, dice can step up or down from a d4 (the worst) to d12 (the best). 
 

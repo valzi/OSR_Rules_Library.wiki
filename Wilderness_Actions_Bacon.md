@@ -1,6 +1,7 @@
 # Overland actions
 
 1d4 exploding turns to find the source of tracks.
+
 Roll under half Wisdom in order to Hunt, Forage, or gather Herbs. 
 
 Hunting requires to rolls of an arrow usage die and results in 1d4 rations.
