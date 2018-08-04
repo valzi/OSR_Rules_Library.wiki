@@ -2,11 +2,7 @@
 
 ## Charisma
 
-Charisma (CHA) measures a character's force of personality,
-persuasiveness, personal magnetism, physical attractiveness, and ability
-to lead. This ability is important for how NPCs or monsters will respond
-to a character in an encounter. Charisma also determines the number of
-retainers a character may have and their morale.
+Charisma (CHA) measures a character's force of personality, persuasiveness, personal magnetism, physical attractiveness, and ability to lead. This ability is important for how NPCs or monsters will respond to a character in an encounter. Charisma also determines the number of retainers a character may have and their morale.
 
 - ***Reaction adjustment*** applies when hiring Retainers and when interacting with monsters (see ***Encounters***).
 
@@ -26,18 +22,14 @@ retainers a character may have and their morale.
 
 ## Constitution
 
-Constitution (CON) represents a character's health and stamina. A
-Constitution bonus increases a character's hit points, making this
-ability important for all classes.
+Constitution (CON) represents a character's health and stamina. A Constitution bonus increases a character's hit points, making this ability important for all classes.
 
 - ***Standard adjustment*** applies when rolling a character's hit points (i.e. at 1st level and every time a level is gained thereafter). A character always gains at least 1 hit point per Hit Die, regardless of CON modifier.
 
 
 ## Dexterity
 
-Dexterity (DEX) measures hand-eye coordination, agility, reflexes, and
-balance. This ability is important for combat-oriented classes, as it
-affects Armour Class, and for characters who focus on missile combat.
+Dexterity (DEX) measures hand-eye coordination, agility, reflexes, and balance. This ability is important for combat-oriented classes, as it affects Armour Class, and for characters who focus on missile combat.
 
 - ***Standard adjustment*** is applied to attack rolls (but not damage rolls) made with a ranged weapon and modifies the character's Armour Class (a bonus lowers AC, a penalty raises it).
 
@@ -57,8 +49,7 @@ affects Armour Class, and for characters who focus on missile combat.
 
 ## Intelligence
 
-Intelligence (INT) determines how well a character learns, remembers,
-and reasons.
+Intelligence (INT) determines how well a character learns, remembers, and reasons.
 
 - ***Language ability*** denotes the character's ability to speak, read, and write in his or her native tongue and other languages.
 
@@ -78,18 +69,13 @@ and reasons.
 
 ## Strength
 
-Strength (STR) rates a character's brawn, muscle, and physical power.
-This ability is especially important for characters who focus on melee
-combat.
+Strength (STR) rates a character's brawn, muscle, and physical power. This ability is especially important for characters who focus on melee combat.
 
 - ***Standard adjustment*** is applied to attack and damage rolls with melee weapons and to attempts to force open a stuck door (see **Doors**).
 
 
 ## Wisdom
 
-Wisdom (WIS) encompasses a character's willpower, common sense,
-perception, and intuition. While Intelligence represents one's ability
-to analyse information, Wisdom represents being in tune with and aware
-of one's surroundings.
+Wisdom (WIS) encompasses a character's willpower, common sense, perception, and intuition. While Intelligence represents one's ability to analyse information, Wisdom represents being in tune with and aware of one's surroundings.
 
 - ***Standard adjustment*** is applied to saving throws versus magical effects. This normally does not include saves against breath attacks, but may apply to any other saving throw category.
