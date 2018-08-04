@@ -37,3 +37,12 @@ To explore the hex the characters are in, spend the same number of hours it woul
 > Plain = Check MOVE + [WIS+7] 
 > Mountain, Hill, Forest = Check MOVE + [WIS-5]
 > Desert, Jungle, Swamp = Check MOVE + [WIS-2]
+
+### Arnold's ideas:
+
+- Hunting.  Slows the party down a lot and costs some ammunition, but might yield a lot food.
+- Foraging.  Slows the party down a little, but might yield modest amounts of food.
+- Befriending NPCs.  Can raise their morale.  If you talk to an NPC all day and make a successful Charisma check, roll a d12.  If the result is higher than the NPC's current morale, it improves by 1.  Requires a tiny bit of roleplaying.
+- Herbalizing.  Slows the party down a little, but might yield valuable medicines and antidotes.
+- Just chatting with each other.  Awards a tiny amount of XP, like 10xp per day traveled in dangerous wilderness.  Requires a tiny bit of roleplaying.
+- Scouting.  Slows the party down a litte, but gives them a chance to find a defensible/hidden place to spend the night.  Also gives a higher chance of finding hidden locations in the hex.
