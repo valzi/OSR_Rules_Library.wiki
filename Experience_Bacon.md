@@ -2,15 +2,11 @@
 
 ### Recovered Treasure
 
-> **1 Looted GP = 1XP**, after converted to coins (by sale) and safe.
-
 Coins and any treasure that is converted to coins will produce experience points at a rate of 1 experience point per 1 gold piece, once the treasure is safe. (If a player character sleeps 8 hours or spends the treasure, the treasure is considered "safe.") 
 
-GP stolen from civilized settlements does not count. Only treasure taken from a dungeon, wilderness hideaway, bandits, or other such location counts for experience.
+GP stolen from civilized settlements does not count. Only treasure taken from a dungeon, wilderness hideaway, bandits, or other such "adventure locations" counts for experience.
 
 ### Division of Experience
-
-> **Split EXP equally**.
 
 Each surviving player character receives an equal percentage of all experience gained from treasure that was obtained through a collaborative effort.
 

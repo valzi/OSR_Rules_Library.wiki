@@ -1,3 +1,3 @@
 ## Fire
 
-> **On Fire**: Take 1D6 DMG per Combat Round. Extinguishing uses one Combat Round (DEX check.)
+When on fire, take 1D6 DMG per Combat Round. Extinguishing a fire normally uses one Combat Round and requires a successful DEX check.

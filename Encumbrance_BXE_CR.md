@@ -1,6 +1,6 @@
 ## Encumbrance (Optional Rule)
 
-*Author's note: The original Basic rules contain ambiguities relating to the encumbrance system. I have attempted to resolve these ambiguities in a sensible and consistent way, but other interpretations of the original rules are possible.*
+*Author's note: The original Basic rules contain ambiguities relating to the encumbrance system. I have attempted to resolve these ambiguities in a sensible and consistent way, but other interpretations of the original rules are possible. *
 
 It is important to keep track of how much player characters are carrying, because this affects how much treasure they can haul from a dungeon. Groups who wish different characters to have different movement rates (see ***Movement***), based on the amount of equipment or treasure they are carrying may use one of the following rules. The same rule should be applied to all characters.
 

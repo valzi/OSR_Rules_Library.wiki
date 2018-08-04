@@ -1,8 +1,8 @@
 ## Drunkenness
 
-Typically, every alcoholic drink beyond the first adds one point of drunkenness, but this will depend on the Constitution of the character and on the alcoholic content of the drink.
-
 Each point of drunkenness expands the critical failure range by 1 until morning.
+
+Typically, every alcoholic drink beyond the first adds one point of drunkenness, but this will depend on the Constitution of the character and on the alcoholic content of the drink.
 
 ---
 
