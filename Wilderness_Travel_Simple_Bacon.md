@@ -33,10 +33,6 @@ They may travel up to 12 hours.
 
 They may push it and travel up to 16 hours. If they do, they gain Fatigue and may only travel 6 hours the next day.
 
-## Exploration
-
-A player character may spend 6 hours to make a Wisdom check to explore a hex. Upon failure, spending another 6 hours will yield success without a roll, unless the GM has determined that a location of interest is very well-hidden.
-
 ## Travel Chart
 
 Hours to move 6 miles (the size of a standard hex.)
@@ -51,3 +47,19 @@ Hours to move 6 miles (the size of a standard hex.)
 | **Jungle**   | 6                  | 12          | 2                   | 3 in 6                     |
 | **Swamp**    | 6                  | 12          | 2                   | 3 in 6                     |
 | **Mountain** | 7                  | 6           | 1                   | 2 in 6                     |
+
+## Daylight
+
+Traveling at night is nearly impossible without a road. (You might choose to make an exception for a full moon.) 
+
+When night travel occurs, increase the probability of a random encounter by one die face at night.
+
+Winter - 8 hours of light
+Spring/Fall - 11 hours of light
+Summer - 14 hours of light
+
+## Overland Sight
+
+Characters can usually see for three miles around them, in open terrain. 
+
+This range may sometimes be reduced (e.g. in overgrown terrain such as a forest) or increased (e.g. looking out from the top of a mountain.)
