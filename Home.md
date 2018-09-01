@@ -20,7 +20,7 @@ Full length explanation.
 
 Examples and advice.
 
-Credit: [Name](link)
+Credit: [Name](link).
 
 # Mission Statement
 
