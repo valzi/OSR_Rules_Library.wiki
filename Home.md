@@ -12,15 +12,15 @@ Please join the wiki and add your favorite house rules! Give your document a nam
 
 ## Style Guide for Rules
 
-`> Formulas and summary notes which are useful if you've already read. These may be copied and pasted to make a GM screen.`
+> Formulas and summary notes which are useful if you've already read. These may be copied and pasted to make a GM screen.
 
-`Full length explanation.`
+Full length explanation.
 
-`------`
+------
 
-`Examples and advice.`
+Examples and advice.
 
-`Credit: [Name](link).`
+Credit: [Name](link).
 
 # Mission Statement
 
