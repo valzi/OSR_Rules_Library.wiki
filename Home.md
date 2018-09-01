@@ -8,7 +8,7 @@ All files are tagged at the end to help you find files from the same creator or 
 
 # Contribute!
 
-Please join the wiki and add your favorite house rules! Give your document a name that is similar to those already here, if possible, so that it will be sorted accordingly.
+Please add your favorite house rules! Give your page a title is similar to those already here, if possible, so that it will be sorted accordingly.
 
 ## Style Guide for Rules
 
