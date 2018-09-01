@@ -9,5 +9,4 @@
 
 ### Encounter Distance
 
-An encounter usually occurs at the maximum range the player party can see. 
-
+An encounter usually occurs at the maximum range the player party can see.
