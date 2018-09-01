@@ -20,6 +20,8 @@ Full length explanation.
 
 Examples and advice.
 
+Credit: [Name](link)
+
 # Mission Statement
 
 - Create a collection of rules documents focusing on quick and easy reference.
