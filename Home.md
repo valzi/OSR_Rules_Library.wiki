@@ -26,3 +26,7 @@ Credit: [Name](link).
 
 - Create a collection of rules documents focusing on quick and easy reference.
 - Each section of the document should be broadly compatible so that it might be added to almost any OSR ruleset as seamlessly as possible. Specifically, it should be compatible with B/X and B/X Essentials.
+
+# How to use Markdown
+
+https://www.markdownguide.org/cheat-sheet/
