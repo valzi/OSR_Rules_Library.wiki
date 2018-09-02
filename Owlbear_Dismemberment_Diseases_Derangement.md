@@ -126,13 +126,13 @@ Roll a random curse
 
 **Psychic**
 
-_Minor - Stress_
+_Minor - Crack_
 
-Gain Trauma equal to the damage
+Gain Trauma equal to the damage, take the Major if you are already in a Breakdown
 
-_Major - Crack_
+_Major - Slave (odd) / Spiral (even)_
 
-Immediately have a Breakdown
+Take a single command from the attacker, Save or Die if you resist OR you are now [1d4]: blinded, lame, mute or prone to seizures
 
 **Curses**
 
