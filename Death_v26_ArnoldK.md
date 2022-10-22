@@ -38,9 +38,12 @@ At the end of each combat round, make a DC 11 Con check.
 
 At the end of each combat round, roll a d20.
 
-*  Natural 1: you lose two points from a random stat.
-*  2-9: you lose a point from a random stat.
-*  Natural 20: your condition improves to Knocked Out.
+| Roll | Result                               |
+|:----:|:-------------------------------------|
+| Natural 1 | you lose two points from a random stat. |
+|  2-9 | you lose a point from a random stat. |
+|  Natural 20 | your condition improves to Knocked Out. |
+
 *  If you've lost more than two stat points from this injury, you die.
 *  Anyone can attempt to stabilize you with a -7 Int check. Once you are stabilized, your condition improves to Knocked Out.
 *  Getting dropped to dying is probably going to be at least 3 turns of downtime: one round spent getting out of Dying, one round getting out of Knocked Out, and one round standing up and recovering your dropped sword.
