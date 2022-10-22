@@ -8,17 +8,15 @@ Charisma (CHA) measures a character's force of personality, persuasiveness, pers
 
 - ***Max \# of retainers*** and ***retainer morale*** determine the number of ***Retainers*** a character may have in his or her pay at any one time and their loyalty to the character.
 
-  **CHA**   **Reaction Adjustment**   **Max \# of Retainers**   **Retainer Morale**
-
-------
-
-  3         -2                        1                         4
-  4-5       -1                        2                         5
-  6-8       -1                        3                         6
-  9-12      None                      4                         7
-  13-15     +1                        5                         8
-  16-17     +1                        6                         9
-  18        +2                        7                         10
+| **CHA**  | **Reaction Adjustment** |  **Max \# of Retainers** |  **Retainer Morale** |
+|:--------:|:--------:|:--------:|:--------:|
+|  3       |  -2      |   1      |   4    |
+|  4-5     |  -1      |   2      |   5    |
+|  6-8     |  -1      |   3      |   6    |
+|  9-12    |  None    |   4      |   7    |
+|  13-15   |  +1      |   5      |   8    |
+|  16-17   |  +1      |   6      |   9    |
+|  18      |  +2      |   7      |   10   |
 
 ## Constitution
 
