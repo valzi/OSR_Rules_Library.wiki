@@ -33,17 +33,15 @@ Dexterity (DEX) measures hand-eye coordination, agility, reflexes, and balance. 
 
 - ***Initiative adjustment*** modifies the character's initiative roll, if the optional rule for individual initiative is being used (see ***Basic Combat Procedure***).
 
-  **DEX**   **Initiative Adjustment**
-
-------
-
-  3         -2
-  4-5       -1
-  6-8       -1
-  9-12      None
-  13-15     +1
-  16-17     +1
-  18        +2
+|  **DEX** |  **Initiative Adjustment** |
+|:------:|:------:|
+|  3     |  -2    |
+|  4-5   |  -1    |
+|  6-8   |  -1    |
+|  9-12  |  None  |
+|  13-15 |  +1    |
+|  16-17 |  +1    |
+|  18    |  +2    |
 
 ## Intelligence
 
@@ -53,17 +51,15 @@ Intelligence (INT) determines how well a character learns, remembers, and reason
 
 - ***Bonus languages*** determines the number of additional languages the character can choose during character creation.
 
-  **INT**   **Language Ability**                     **Bonus Languages**
-
-------
-
-  3         Unable to read or write, broken speech   0
-  4-5       Unable to read or write                  0
-  6-8       Can write simple words                   0
-  9-12      Can read and write native languages      0
-  13-15     Can read and write native languages      1
-  16-17     Can read and write native languages      2
-  18        Can read and write native languages      3
+|  **INT**  | **Language Ability**                   |  **Bonus Languages** |
+|:---------:|:---------------------------------------|:--------------------:|
+|  3       |  Unable to read or write, broken speech |  0    |
+|  4-5     |  Unable to read or write                |  0    |
+|  6-8     |  Can write simple words                 |  0    |
+|  9-12    |  Can read and write native languages    |  0    |
+|  13-15   |  Can read and write native languages    |  1    |
+|  16-17   |  Can read and write native languages    |  2    |
+|  18      |  Can read and write native languages    |  3    |
 
 ## Strength
 
